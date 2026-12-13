@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Through My Eyes</string>
+    <string name="app_subtitle">The way I remember us.</string>
+    <string name="cd_back">Back</string>
+    <string name="cd_pause">Pause and Journal</string>
+    <string name="cd_recenter_camera">Recenter Camera</string>
+    <string name="cd_interact">Interact with memory</string>
+    <string name="cd_audio_toggle">Toggle Sound</string>
+</resources>

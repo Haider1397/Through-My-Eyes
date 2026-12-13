@@ -1,0 +1,8 @@
+{
+  "name": "Through My Eyes",
+  "description": "An interactive 3D handcrafted felt and chenille memory world — a playable first wedding anniversary gift in three chapters.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
